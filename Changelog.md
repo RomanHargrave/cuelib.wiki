@@ -1,0 +1,33 @@
+Cuelib changelog and roadmap
+============================
+
+#1.2.1
+##2008-06-13
+  * Cuelib is Java 5 compatible again. (Issue 19.)
+
+#1.2.0
+##2008-05-21
+  * Documentation comes with an XML Schema for the output of !CueSheetToXmlSerializer. (Issue 1.)
+  * The documentation comes with an XSLT stylesheet that can convert the output of !CueSheetToXmlSerializer back into a regular cue sheet. (Issue 3.) This effectively means that you can use all your XML tooling to edit cue sheets, by using cuelib to turn your cue sheets into XML, editing this XML and then using the cuelib XSLT to turn the XML back into a cue sheet.
+  * !TrackCutterCommand has greatly improved file selection. Can now recurse though subdirectories up to a specified depth (which may be infinite), select files using a regular expression, and use configurable base directories. (Issue 2.)
+  * !TrackCutterCommand will now print progress information to stderr. It has options to customize this behaviour. (Issue 5.)
+  * Cuelib now comes with JDK 1.4 logging facilities. (Issue 7.)
+  * !TrackCutterCommand can now read a cue sheet from standard input. (Issue 4.)
+  * The documentation has been improved. (Issue 15.)
+
+#1.1.1
+##2008-04-13
+  * !TrackCutter tool now has an option to disregard pregaps with length below some threshold.
+  * Minor correction in !TrackCutterCommand help message.
+  * !TrackCutterCommand now has an explicit "help" option.
+
+#1.1.0
+##2008-04-12
+  * Added a !TrackCutter command line tool that can create individual tracks based on the information in a cue sheet. Includes support for post-processing (for instance, by encoding with LAME), tracks hidden in pregaps, basic audio format conversions.
+  * Added a serializer that writes to XML.
+  * Added a convenient method for getting various metadata from cue sheets.
+*Note: cue sheet data structure is slightly incompatible with 1.0.0, due to different constructors.*
+
+#1.0.0
+##2008-02-11
+  * Initial release. Includes data structures for an internal representation of cue sheets, a parser, and a serializer.
